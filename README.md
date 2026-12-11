@@ -213,7 +213,7 @@ Do not connect the prototype to production ICS/SCADA networks or live industrial
 
 ## Author
 
-**Sagar Chauhan**
+**Rushikesh Chavan**
 
 Cybersecurity | Industrial Network Security | Software Development
 
